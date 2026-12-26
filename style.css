@@ -1,0 +1,27 @@
+:root{--bg:#07061a;--ink:#eef4ff;--cy:#5ef2ff;--mg:#ff5fd2;--glass:rgba(22,20,58,.78)}
+*{box-sizing:border-box;margin:0}
+body{background:radial-gradient(ellipse at 50% 80%,#1b1660,var(--bg) 65%) fixed;color:var(--ink);font:17px/1.55 "Atkinson Hyperlegible",sans-serif;height:100vh;overflow:hidden}
+#stage{position:fixed;inset:0;touch-action:none;cursor:grab}
+header{position:fixed;top:20px;left:24px;pointer-events:none}
+h1,h2{font-family:Syne,sans-serif;line-height:1.1}
+h1{font-size:clamp(26px,4vw,48px);text-shadow:-2px 0 var(--mg),2px 0 var(--cy)}
+button,.btn{pointer-events:auto;font:inherit;color:var(--ink);background:var(--glass);border:1px solid var(--cy);border-radius:4px;padding:7px 14px;cursor:pointer;text-decoration:none;display:inline-block}
+button:hover,.btn:hover,button[aria-current=true]{background:var(--cy);color:var(--bg)}
+button:disabled{opacity:.6;background:var(--glass);color:var(--ink)}
+:focus-visible{outline:3px solid var(--mg);outline-offset:2px}
+header button{margin-top:10px}
+#drawer{position:fixed;right:16px;top:16px;bottom:74px;width:min(390px,calc(100% - 32px));overflow:auto;padding:20px;background:var(--glass);backdrop-filter:blur(10px);border-top:2px solid var(--cy);border-bottom:2px solid var(--mg)}
+#drawer.closed{bottom:auto;width:auto;padding:8px}
+.closed #content{display:none}
+#fold{float:right;font-size:14px}
+h2{font-size:28px;margin-bottom:12px;clear:both}
+#content p,#content form{margin-bottom:14px}
+#content img{max-width:100%;display:block;margin:0 0 14px}
+ul{list-style:none;padding:0}
+li{margin:6px 0}
+li>.btn,li>button{width:100%;text-align:left}
+input,textarea{width:100%;font:inherit;color:var(--ink);background:#0d0b2c;border:1px solid #4a47a0;padding:8px;margin-bottom:8px}
+nav{position:fixed;bottom:16px;left:0;right:0;display:flex;gap:8px;justify-content:center;flex-wrap:wrap;padding:0 8px}
+#now{position:fixed;left:24px;bottom:74px;max-width:45vw}
+#now button{margin-left:10px}
+@media(max-width:760px){#drawer{top:auto;height:44vh;bottom:110px}#drawer.closed{height:auto}header p{display:none}#now{bottom:auto;top:130px;max-width:90vw}}

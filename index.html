@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>JOHNAVATAR.com | Holodeck</title>
+<meta name="description" content="Gen-AI cinema director, app developer, filmmaker, and film/TV production and post engineer.">
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@600;800&family=Atkinson+Hyperlegible&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="stage" aria-label="Holographic stage. Drag to look around."></canvas>
+<header><h1>JOHNAVATAR</h1><p>Gen-AI cinema director, app creator, filmmaker</p><button id="vr" disabled>Checking for VR…</button></header>
+<main id="drawer" aria-live="polite"><button id="fold">Hide panel</button><div id="content"></div></main>
+<nav id="nav" aria-label="Sections"></nav>
+<audio id="radio"></audio>
+<div id="now" hidden><span></span><button>Stop radio</button></div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
